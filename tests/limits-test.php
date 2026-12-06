@@ -90,13 +90,23 @@ check('config: key read from environment', $c['api_key'] === 'test-key-not-real'
 $p = hankbot_system_prompt();
 check('persona: mailing address is the placeholder', str_contains($p, 'Example Publishing LLC') && !str_contains($p, '{{MAIL_ADDRESS}}'));
 
-// 9. No ages or birth years for Merle or Hank (must stay accurate over time).
+// 9. No ages or birth years; Hank is a grandfather, never a "family man."
 $js = file_get_contents(dirname(__DIR__) . '/public/hank-bot.js');
 $lib = file_get_contents(dirname(__DIR__) . '/src/hankbot-lib.php');
 $blob = $p . "\n" . $js . "\n" . $lib;
 $ageHit = preg_match('/\b83\b|born in 1957|years?\s+old|year-old|too old|in his 80s|eighty-three/i', $blob);
 check('persona and canned answers have no ages or birth years', $ageHit === 0);
 check('persona still names Merle and calls him a senior', str_contains($p, 'Merle') && str_contains($p, "He's a senior"));
+check('persona describes Hank as a grandfather with time for his grandkids', str_contains($p, 'a grandfather from farm country in the Midwest who now has more time to spend with his grandkids') && str_contains($p, 'Never describe Hank as a dad or a family man'));
+$fm = 0;
+if (preg_match_all('/family man/i', $blob, $m)) {
+    $fm = count($m[0]);
+}
+check('family man appears only in the never-describe-Hank-as rule', $fm === 1 && str_contains($p, 'Never describe Hank as a dad or a family man'));
+$intro = "I'm a grandfather from farm country in the Midwest, in a little town where the grain elevator is still the tallest thing around. I write simple, friendly guides for people who don't speak tech.";
+$home = "I'm a grandfather from farm country in the Midwest, in a little town where the grain elevator is still the tallest thing around. These days I have more time to spend with my grandkids. My dad, Merle, is a senior, and these guides started with him.";
+check('widget uses Jerry\'s approved intro line', str_contains($js, $intro));
+check('widget uses Jerry\'s approved home intro chunk', str_contains($js, $home));
 
 echo $fail === 0 ? "\nAll tests passed.\n" : "\n$fail test(s) failed.\n";
 exit($fail === 0 ? 0 : 1);

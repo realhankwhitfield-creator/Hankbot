@@ -28,3 +28,4 @@ This repo was extracted from the staged copy of the site (the same code that is 
 
 ## Age wording (2026-12-05, prepared, not yet pushed)
 - Removed Hank's birth year and Merle's age from `src/hankbot-persona.php` and the About-page canned answers in `public/hank-bot.js`. Merle's name is kept. Wording now uses "senior" (or drops the age) so it stays accurate over time.
+- Replaced descriptions of Hank as a "grandad" or "family man" with Jerry's approved wording (v2): Hank is "a grandfather from farm country in the Midwest who now has more time to spend with his grandkids." Merle stays Hank's dad, a senior. The persona says HankBot must never give an age for Hank or Merle and must never describe Hank as a dad or a family man. The widget intro line and home intro chunk match Jerry's approved copy exactly. The visitor-question keyword `grandparent` (for the Seniors book) is unchanged.

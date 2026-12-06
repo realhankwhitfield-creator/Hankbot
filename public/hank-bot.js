@@ -1031,7 +1031,7 @@
 
   var PAGES = {
     home: {
-      intro: "This is the front porch of my site. I write plain-English guides to computers and AI for beginners and seniors. One step at a time. No jargon. No rush.",
+      intro: "I'm a grandfather from farm country in the Midwest, in a little town where the grain elevator is still the tallest thing around. These days I have more time to spend with my grandkids. My dad, Merle, is a senior, and these guides started with him.",
       answers: [
         [/\b(what is this|what('?s| is) this (site|page)|what do you do|what('?s| is) here)\b/i, "This is my home on the web. I write short, friendly guides to computers and AI for beginners and seniors. You'll find my books, free slide shows, a free WhatsApp guide, and a little $1.99 helper called the Spam-Call Scrubber. If you're not sure where to go, start with [the Books page](books.html)."],
         [/\b(where (do|should) i (start|begin)|new to (computers|this|ai)|beginner|start here)\b/i, "If computers feel new, start with Computers Made Easy for Seniors. If you'd like to try AI, start with 10 Things You Can Do with Grok Bot. Both are on [the Books page](books.html). No question is too basic."],
@@ -1044,7 +1044,7 @@
       answers: [
         [/\b(merle|your dad|your father)\b/i, "Merle is my dad. He's a senior. He can fix a fence, read the sky, and get a stubborn gate to close. He's been learning computers for years now. He forgets a little, laughs about it, and comes right back for more. The books are dedicated to him."],
         [/\b(how did (it|this|you) (start|begin|get started)|why do you write|why (did|do) you (start|write)|how it started)\b/i, "It started at the kitchen table. Dad wanted to open a photo someone had emailed him, and he was afraid one wrong click would break the machine. I told him a computer is not a tractor. It won't throw a rod if you poke the wrong thing. When that picture opened, he grinned, and I knew a patient guide would help."],
-        [/\b(who are you|who is hank|about (you|hank)|where are you from|where do you live|tell me about yourself)\b/i, "I'm a grandad from farm country in the Midwest, in a little town where the grain elevator is still the tallest thing around. I write simple, friendly guides for people who don't speak tech."],
+        [/\b(who are you|who is hank|about (you|hank)|where are you from|where do you live|tell me about yourself)\b/i, "I'm a grandfather from farm country in the Midwest, in a little town where the grain elevator is still the tallest thing around. I write simple, friendly guides for people who don't speak tech."],
         [/\b(paid|sponsor(ed)?|independent|work for|endorsed)\b/i, "I'm independent. I'm not paid by the companies I write about, and I'll tell you what a tool can't do, not just what it can."],
         [/\b(buy|price|cost|how much|purchase|for sale|available)\b/i, NOT_ON_SALE]
       ]
