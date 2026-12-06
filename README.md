@@ -96,3 +96,7 @@ The live widget plays about 117 pre-recorded voice clips for greetings and page 
 ## License
 
 MIT, copyright 2026 Hank Whitfield. See `LICENSE`.
+
+## Artwork
+
+The hat artwork in `public/images/` is (c) 2026 Hank Whitfield, all rights reserved. It is not covered by the MIT license, which applies to the code only.
