@@ -1,0 +1,33 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+config.php
+*.local.php
+chat-config.php
+
+# Runtime data written by the PHP backend (visitor questions, follow-ups, usage counters)
+hankbot-data/
+hankbot-data-private/
+chat-usage/
+*.jsonl
+*.log
+logs/
+
+# Voice clips and other media (not shipped in this repo)
+audio/
+*.mp3
+*.wav
+
+# Netrc / credentials / keys
+.netrc
+*.pem
+*.key
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.bak

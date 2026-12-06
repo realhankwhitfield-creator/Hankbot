@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HankBot demo page</title>
+<!-- Minimal page showing how to add the HankBot widget. Replace with your own site. -->
+<style>
+  :root { --ink: #2b1d14; --red: #a32a1e; --line: #d8c9ad; --head: Georgia, "Times New Roman", serif; }
+  body { margin: 0; font: 1.1rem/1.6 Georgia, serif; color: var(--ink); background: #fbf4e3; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem 8rem; }
+  h1 { font-family: var(--head); }
+</style>
+<link rel="stylesheet" href="hank-bot.css">
+<link rel="stylesheet" href="css/hankbot-anim.css">
+</head>
+<body data-hankbot-grok="off">
+<main id="main">
+  <h1>HankBot demo page</h1>
+  <p>This page only exists to show the chat widget. Tap the round <strong>Chat with Hankbot</strong> button at the bottom of the screen and ask a question.</p>
+  <p>Questions go to <code>chat.php</code>. With no API key set, HankBot answers from its built-in list and offers a follow-up form. With a key, anything it does not already know goes to the Grok API.</p>
+</main>
+<!-- The widget builds itself; it only needs these two scripts and the stylesheets above. -->
+<script src="hank-bot.js" defer></script>
+<script src="js/hankbot-anim.js" defer></script>
+</body>
+</html>
