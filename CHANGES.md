@@ -25,3 +25,6 @@ This repo was extracted from the staged copy of the site (the same code that is 
 ## Known notes
 - `src/hankbot-persona.php`, the canned answers in `src/hankbot-lib.php`, and the page answers in `public/hank-bot.js` are written for the Hank Whitfield site (books, prices, pages).
 - The code targets PHP 8.2 (the live version). On PHP 8.5 the legacy `$http_response_header` usage in `public/chat.php` raises a deprecation notice only.
+
+## Age wording (2026-12-05, prepared, not yet pushed)
+- Removed Hank's birth year and Merle's age from `src/hankbot-persona.php` and the About-page canned answers in `public/hank-bot.js`. Merle's name is kept. Wording now uses "senior" (or drops the age) so it stays accurate over time.

@@ -90,5 +90,13 @@ check('config: key read from environment', $c['api_key'] === 'test-key-not-real'
 $p = hankbot_system_prompt();
 check('persona: mailing address is the placeholder', str_contains($p, 'Example Publishing LLC') && !str_contains($p, '{{MAIL_ADDRESS}}'));
 
+// 9. No ages or birth years for Merle or Hank (must stay accurate over time).
+$js = file_get_contents(dirname(__DIR__) . '/public/hank-bot.js');
+$lib = file_get_contents(dirname(__DIR__) . '/src/hankbot-lib.php');
+$blob = $p . "\n" . $js . "\n" . $lib;
+$ageHit = preg_match('/\b83\b|born in 1957|years?\s+old|year-old|too old|in his 80s|eighty-three/i', $blob);
+check('persona and canned answers have no ages or birth years', $ageHit === 0);
+check('persona still names Merle and calls him a senior', str_contains($p, 'Merle') && str_contains($p, "He's a senior"));
+
 echo $fail === 0 ? "\nAll tests passed.\n" : "\n$fail test(s) failed.\n";
 exit($fail === 0 ? 0 : 1);

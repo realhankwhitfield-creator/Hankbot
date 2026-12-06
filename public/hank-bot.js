@@ -1040,9 +1040,9 @@
       ]
     },
     about: {
-      intro: "This page is about me, and how these guides got started at the kitchen table with my dad, Merle. He's 83, and he's been learning computers for years.",
+      intro: "This page is about me, and how these guides got started at the kitchen table with my dad, Merle. He's a senior, and he's been learning computers for years.",
       answers: [
-        [/\b(merle|your dad|your father)\b/i, "Merle is my dad. He's 83. He can fix a fence, read the sky, and get a stubborn gate to close. He's been learning computers for years now. He forgets a little, laughs about it, and comes right back for more. The books are dedicated to him."],
+        [/\b(merle|your dad|your father)\b/i, "Merle is my dad. He's a senior. He can fix a fence, read the sky, and get a stubborn gate to close. He's been learning computers for years now. He forgets a little, laughs about it, and comes right back for more. The books are dedicated to him."],
         [/\b(how did (it|this|you) (start|begin|get started)|why do you write|why (did|do) you (start|write)|how it started)\b/i, "It started at the kitchen table. Dad wanted to open a photo someone had emailed him, and he was afraid one wrong click would break the machine. I told him a computer is not a tractor. It won't throw a rod if you poke the wrong thing. When that picture opened, he grinned, and I knew a patient guide would help."],
         [/\b(who are you|who is hank|about (you|hank)|where are you from|where do you live|tell me about yourself)\b/i, "I'm a grandad from farm country in the Midwest, in a little town where the grain elevator is still the tallest thing around. I write simple, friendly guides for people who don't speak tech."],
         [/\b(paid|sponsor(ed)?|independent|work for|endorsed)\b/i, "I'm independent. I'm not paid by the companies I write about, and I'll tell you what a tool can't do, not just what it can."],
